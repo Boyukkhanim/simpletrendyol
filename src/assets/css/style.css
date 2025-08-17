@@ -1,0 +1,44 @@
+.search-box {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+
+    input {
+        width: 350px;
+        border: none;
+    }
+
+    i {
+        color: orange;
+    }
+}
+
+.choose {
+    display: flex;
+    gap: 25px;
+
+    li {
+        list-style: none;
+    }
+}
+
+.bar {
+    p {
+        i {
+            color: orange;
+        }
+    }
+}
+
+.add {
+    display: flex;
+    align-items: center;
+    color: orange;
+    font-size: 20px;
+
+    button {
+        margin-bottom: 10px;
+        border: none;
+    }
+}
